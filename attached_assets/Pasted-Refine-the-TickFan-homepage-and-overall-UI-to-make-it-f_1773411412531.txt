@@ -1,0 +1,115 @@
+Refine the TickFan homepage and overall UI to make it feel much more premium, sporty, and closer in experience quality to Ticketmaster, while keeping it original and not copying branding.
+
+IMPORTANT:
+- Keep the design LIGHT overall, not dark.
+- The site should feel like a real sports ticketing platform, not a plain startup landing page.
+- Make the design elegant, polished, sporty, commercial, and investor-ready.
+- Preserve the existing project and improve it instead of rebuilding from scratch unless absolutely necessary.
+
+MAIN CHANGES REQUIRED:
+
+1. Add "Home" as the first item in the top navigation bar.
+   Final navbar order should be something like:
+   - Home
+   - Matches
+   - Marketplace
+   - Verify Ticket
+   - Dashboard
+   - Contact
+   - Log in
+   - Sign Up
+
+2. Make the website look more luxurious and more similar in confidence and layout quality to professional ticketing platforms like Ticketmaster, but keep it original.
+
+3. The current hero section should NOT have a plain empty background.
+   Replace the white blank hero background with a strong sports-related visual background.
+   Use:
+   - a full-width stadium background
+   - or a football match crowd atmosphere
+   - or a premium live sports scene
+   The background should clearly communicate that this is a sports ticketing website.
+
+4. Add a soft overlay/gradient on top of the hero background so the text stays readable.
+   Use a premium gradient such as:
+   - dark blue overlay fading softly
+   - or blue/black transparent overlay
+   Keep the rest of the site light, but make the hero visually rich and sporty.
+
+5. Keep the main hero headline centered and strong:
+   "Buy Real Tickets. Support Real Sports."
+   Make it more visually impressive:
+   - larger
+   - stronger hierarchy
+   - more premium spacing
+   - more impactful typography
+
+6. Improve the hero subheadline so it feels more premium and compelling for real fans and investors.
+
+7. Improve the hero buttons:
+   - Make "Browse Matches" stronger and more premium
+   - Make "Sell a Ticket" more polished
+   - Better spacing, shape, hover state, and contrast
+
+8. Make the homepage feel clearly sports-related across the first screen:
+   - sports imagery
+   - stronger event energy
+   - premium ticketing feeling
+   - less empty white space
+
+9. Improve the metric/stat cards under the hero:
+   - more premium card styling
+   - better spacing
+   - cleaner shadows
+   - better border treatment
+   - more polished number hierarchy
+
+10. Improve the full homepage structure and make it feel more like a serious commercial platform:
+   - Featured Matches section should look richer
+   - Event cards should be more attractive and premium
+   - Marketplace preview should look stronger
+   - Dashboard preview should feel more executive/product-level
+   - Footer should be more polished
+
+11. Improve typography site-wide:
+   - stronger headings
+   - cleaner font hierarchy
+   - better spacing
+   - more premium feel
+
+12. Improve visual consistency:
+   - card spacing
+   - paddings
+   - alignment
+   - section rhythm
+   - CTA hierarchy
+
+13. Make the interface feel like a real sports startup product that could impress:
+   - hackathon judges
+   - executives
+   - investors
+   - and a high-standard reviewer
+
+DESIGN DIRECTION:
+- Light theme
+- White / light gray backgrounds
+- Royal blue primary
+- Bright blue accents
+- Cool gray borders
+- Premium clean shadows
+- Rounded but professional cards
+- Bold sports-tech aesthetic
+
+KEEP:
+- the current TickFan identity
+- the sports ticketing concept
+- the premium light direction
+
+DO NOT:
+- switch back to dark theme
+- make it generic
+- make it look empty
+- remove the sporty feeling
+- leave the hero plain white
+
+At the end, make sure the final homepage immediately tells the user:
+"This is a premium sports ticketing platform."

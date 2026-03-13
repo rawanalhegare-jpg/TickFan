@@ -1,0 +1,154 @@
+Continue building on the current TickFan project.
+Do not reset, rebuild from scratch, or replace the current design.
+Keep the existing premium light sports UI and extend it into a more complete, investor-ready product.
+
+IMPORTANT:
+After making all changes, ensure the app is fully working and ready to publish in Replit as one polished demo.
+
+GOAL:
+Turn TickFan into a presentation-ready sports ticketing platform that can be shown to companies, hackathon judges, and executives.
+
+COMPLETE THESE UPGRADES:
+
+1. Real Match Data Integration
+- Finish integrating real football match data using API-Football
+- Use the secure server-side API key already requested
+- Do not expose the key in frontend code
+- Connect real data to:
+  - Matches page
+  - Featured Matches on homepage
+  - Event Details page
+  - Search and filters
+- Add proper loading and error states
+- Keep the UI premium and clean
+
+2. Anti-Scalping Protection System
+Add a visible anti-scalping system to make TickFan more innovative and realistic.
+
+Include:
+- ticket purchase limit per user
+- resale tracking
+- resale price cap / price increase control
+- suspicious resale activity flag
+- organizer/admin visibility for suspicious resale listings
+- clear trust messaging that TickFan protects fans from black-market abuse
+
+Show this in:
+- checkout flow
+- resale marketplace
+- organizer dashboard
+- admin dashboard
+
+3. Smart QR Ticket Verification
+Add digital ticket trust features.
+
+Include:
+- QR-style ticket component
+- ticket statuses:
+  - Verified
+  - Pending
+  - Used
+  - Resold
+  - Suspicious
+- Verify Ticket page with clear validation result
+- organizer check-in / entry validation concept
+- trust section explaining fraud prevention
+
+Show this in:
+- My Tickets page
+- Verify Ticket page
+- Ticket details
+- Organizer dashboard
+
+4. Intelligent Match Discovery
+Add smart discovery features to make the platform feel more advanced.
+
+Include:
+- recommended matches based on favorite teams
+- suggested matches based on city/location
+- trending / high-demand matches
+- labels such as:
+  - Recommended for You
+  - Near You
+  - Trending This Week
+
+Show this in:
+- homepage
+- matches page
+- fan dashboard
+
+5. Premium Homepage Finalization
+Refine the homepage to feel more like a serious commercial platform similar in confidence to major ticketing products, while staying original.
+
+Requirements:
+- keep light theme
+- keep stadium/sports background in hero
+- keep strong main headline
+- include Home in navbar as first item
+- include:
+  - Home
+  - Matches
+  - Marketplace
+  - Verify Ticket
+  - Dashboard
+  - Contact
+  - Log in
+  - Sign Up
+
+Make the homepage flow feel complete:
+- Hero
+- Search / discovery bar
+- Featured matches
+- Why TickFan
+- Marketplace preview
+- Smart protection features
+- Organizer tools
+- Dashboard preview
+- Final CTA
+- Professional footer
+
+6. Dashboard Improvement
+Make all dashboards feel polished and product-level.
+
+Fan dashboard:
+- My Tickets
+- Upcoming Matches
+- Saved Events
+- Resale Status
+- Recommended Matches
+
+Organizer dashboard:
+- Create Event
+- Ticket Inventory
+- Sales Summary
+- Check-in Overview
+- Suspicious Resale Activity
+
+Admin dashboard:
+- Fraud Alerts
+- Verification Queue
+- Total Revenue
+- Active Listings
+- Platform Health
+
+7. Final Product Quality Pass
+- improve spacing
+- improve card styling
+- improve typography
+- improve button hierarchy
+- remove unfinished sections
+- ensure all pages feel connected and clean
+- ensure navigation works
+- ensure the demo feels complete
+
+VERY IMPORTANT:
+When finished:
+1. make sure the app runs without breaking
+2. make sure it is ready for Replit Publish
+3. do a final polish pass
+4. clearly summarize:
+   - which pages now use real match data
+   - where anti-scalping appears
+   - where QR verification appears
+   - where smart discovery appears
+   - whether the app is ready to publish now

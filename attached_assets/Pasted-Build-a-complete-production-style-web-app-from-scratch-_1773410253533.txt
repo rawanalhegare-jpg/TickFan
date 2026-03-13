@@ -1,0 +1,327 @@
+Build a complete production-style web app from scratch in Replit called "TickFan".
+
+IMPORTANT:
+You are building inside Replit, so organize the project cleanly and make it easy to run with one command.
+The app must be fully functional as a polished frontend demo with realistic mock data and proper structure.
+Do NOT create a messy or overcomplicated setup.
+Do NOT use a dark theme.
+The design must be LIGHT, sporty, premium, modern, and investor-ready.
+
+==================================================
+PROJECT
+==================================================
+
+Project name:
+TickFan
+
+Tagline:
+Fair Sports Ticketing for Real Fans
+
+Core concept:
+TickFan is a sports ticketing and safe resale platform where fans can discover matches, buy official digital tickets, store them securely, verify them, and resell safely within the platform. It also supports organizers and admins with dashboards and analytics.
+
+==================================================
+DESIGN DIRECTION
+==================================================
+
+Design a premium sports-tech interface with:
+- light theme only
+- white and light gray backgrounds
+- royal blue primary
+- bright blue accents
+- subtle cool gray borders
+- clean shadows
+- rounded cards
+- large hero section
+- energetic but clean sports branding
+- responsive layout
+- professional spacing and typography
+
+Suggested colors:
+- Primary: #0F4CDE
+- Secondary: #1DA1F2
+- Accent: #22C55E
+- Background: #F8FAFC
+- Surface: #FFFFFF
+- Border: #DCE3EA
+- Text Dark: #0F172A
+- Text Muted: #64748B
+
+The final design should feel like a real sports startup product, not a student template.
+
+==================================================
+TECH STACK
+==================================================
+
+Use:
+- React
+- TypeScript
+- Vite
+- clean component-based architecture
+- simple local mock data
+- reusable UI components
+- responsive CSS
+- no unnecessary backend complexity unless needed for structure
+
+If backend placeholders are needed, keep them minimal and clean.
+Prefer a frontend-first architecture that runs reliably in Replit.
+
+==================================================
+REPLIT REQUIREMENTS
+==================================================
+
+Make the project easy to use in Replit:
+- ensure the app runs correctly with:
+  npm install
+  npm run dev
+- ensure the production build works with:
+  npm run build
+- ensure the preview/build output is valid
+- keep files organized clearly
+- avoid broken routing
+- avoid incomplete placeholder pages
+- do not leave the app half-finished
+
+At the end, clearly state:
+1. homepage entry file
+2. exact run command
+3. exact build command
+4. exact production output folder
+5. whether it is ready for Vercel deployment
+
+==================================================
+APP STRUCTURE
+==================================================
+
+Build ALL these pages with proper navigation and polished layouts:
+
+1. Home Page
+2. Matches / Events Page
+3. Event Details Page
+4. Checkout Page
+5. My Tickets Page
+6. Safe Resale Marketplace Page
+7. Verify Ticket Page
+8. Fan Dashboard Page
+9. Organizer Dashboard Page
+10. Create Event Page
+11. Organizer Sales Analytics Page
+12. Admin Dashboard Page
+13. Login Page
+14. Sign Up Page
+15. About Page
+16. Contact Page
+17. FAQ Page
+
+==================================================
+HOME PAGE CONTENT
+==================================================
+
+Create a powerful home page with the following sections:
+
+HEADER
+- TickFan logo
+- Home
+- Matches
+- Marketplace
+- Verify Ticket
+- Organizers
+- Login
+- Sign Up
+- CTA button: Get Tickets
+
+HERO
+Headline:
+"Buy Real Tickets. Support Real Sports."
+Subheadline:
+"Discover matches, buy official tickets, resell safely, and protect fans from fraud — all in one seamless platform."
+Buttons:
+- Browse Matches
+- Sell a Ticket
+
+TRUST METRICS
+- 250+ Events
+- 18K+ Tickets Sold
+- 120+ Verified Sellers
+- 10 Cities Covered
+
+FEATURED MATCHES
+Show premium cards with:
+- match image
+- teams
+- date
+- venue
+- city
+- starting price
+- Book Now button
+
+WHY TICKFAN
+Cards for:
+- Official verified tickets
+- Safe fan-to-fan resale
+- Digital wallet
+- QR verification
+- Fraud protection
+- Fast checkout
+
+HOW IT WORKS
+- Browse events
+- Buy securely
+- Receive digital ticket
+- Attend or resell safely
+
+FOR ORGANIZERS
+Explain:
+- create events
+- manage ticket inventory
+- monitor sales
+- validate entry
+- track attendance
+- reduce fraud
+
+MARKETPLACE PREVIEW
+Show resale cards and secure resale explanation
+
+DASHBOARD PREVIEW
+Show polished dashboard widgets and analytics summary
+
+FINAL CTA
+Headline:
+"Built for real fans, real clubs, and fair access."
+
+FOOTER
+- links
+- support
+- privacy
+- terms
+- social placeholders
+
+==================================================
+FUNCTIONAL REQUIREMENTS
+==================================================
+
+FAN FEATURES:
+- browse matches/events
+- search and filter by city, sport, date, club, price
+- event details page
+- choose ticket quantity
+- ticket checkout flow UI
+- digital ticket wallet
+- QR-style ticket card
+- my bookings
+- resell ticket flow
+- ticket verification page
+- profile summary
+
+MARKETPLACE FEATURES:
+- resale listing cards
+- seller trust/verification badge
+- ticket price
+- resale status
+- secure transfer explanation
+
+ORGANIZER FEATURES:
+- organizer dashboard
+- create event form
+- event list
+- ticket tier management
+- inventory summary
+- sales summary
+- check-in summary
+- analytics widgets
+
+ADMIN FEATURES:
+- admin dashboard
+- total users
+- total events
+- total resale listings
+- fraud flags
+- verification queue
+- revenue summary
+
+TICKET STATUS SYSTEM:
+Use realistic badges/statuses:
+- Verified
+- Pending
+- Used
+- Resold
+- Suspicious
+
+==================================================
+MOCK DATA
+==================================================
+
+Use realistic sports-focused mock data for:
+- football matches
+- basketball games
+- finals
+- derbies
+- tournaments
+- clubs
+- venues
+- cities
+- users
+- organizers
+- resale listings
+- ticket statuses
+- dashboard metrics
+
+==================================================
+FILE ORGANIZATION
+==================================================
+
+Organize the project clearly, for example:
+- src/
+  - components/
+  - pages/
+  - data/
+  - layouts/
+  - styles/
+  - assets/
+  - routes/
+- public/
+
+Create reusable components such as:
+- Navbar
+- HeroSection
+- MatchCard
+- StatCard
+- SectionHeader
+- DashboardCard
+- Footer
+- Badge
+- TicketCard
+- ResaleCard
+
+==================================================
+QUALITY BAR
+==================================================
+
+The app must:
+- look polished
+- feel like a real sports platform
+- impress hackathon judges and executives
+- have complete sections, not empty mock shells
+- have realistic copywriting
+- have consistent spacing and styling
+- be ready for demo presentation
+
+Do NOT:
+- use lorem ipsum
+- leave sections unfinished
+- make the app dark
+- generate generic boring cards
+- create broken links or dead navigation
+- overcomplicate the stack unnecessarily
+
+==================================================
+DELIVERABLE
+==================================================
+
+At the end:
+1. summarize the app structure
+2. tell me exactly which file is the homepage
+3. tell me exactly how to run it in Replit
+4. tell me exactly how to build it
+5. tell me exactly which folder should be deployed to Vercel
+6. confirm that the app is deployment-ready

@@ -1,0 +1,86 @@
+Enhance the TickFan platform by adding three high-value smart features that make the product more innovative, more realistic, and more attractive for sports organizations, hackathon judges, and investors.
+
+IMPORTANT:
+Do not rebuild the project from scratch.
+Preserve the existing premium light sports design and integrate these features into the current platform professionally.
+
+ADD THESE 3 CORE FEATURES:
+
+1) Anti-Scalping Protection System
+Create a clear anti-scalping feature set inside the platform to show that TickFan helps clubs and organizers protect real fans from black-market abuse.
+
+Include:
+- ticket purchase limit per user
+- resale tracking status
+- price increase control / resale price cap
+- suspicious resale activity alerts
+- simple UI badges or notices explaining that abusive resale is restricted
+- an organizer/admin view that highlights suspicious listings or excessive price increases
+
+Show this in:
+- checkout flow
+- resale marketplace
+- organizer dashboard
+- admin dashboard
+
+Make it look like a real platform feature, not just text.
+
+2) Smart QR Ticket Verification
+Add a smart digital ticket experience with QR verification.
+
+Include:
+- each ticket card should have a visible QR-style ticket element
+- ticket statuses such as Verified, Pending, Used, Resold, Suspicious
+- a Verify Ticket page where a ticket can be checked and its status shown clearly
+- a check-in / gate validation concept for organizers
+- stronger trust language that explains how this reduces fake tickets and entry fraud
+
+Show this in:
+- My Tickets page
+- Ticket details
+- Verify Ticket page
+- Organizer dashboard
+
+3) Intelligent Match Discovery
+Add a smart discovery experience that makes the platform feel more intelligent.
+
+Include:
+- suggested matches based on favorite teams
+- suggested matches based on city/location
+- trending / most in-demand matches
+- personalized recommendation sections
+- UI labels like Recommended for You, Near You, Trending This Week
+
+Show this in:
+- homepage
+- matches page
+- fan dashboard
+
+DESIGN REQUIREMENTS:
+- keep the site light and premium
+- maintain the sports-tech feel
+- add polished cards, badges, and sections for these features
+- improve the perceived product maturity
+- everything should look presentation-ready
+
+PRODUCT MESSAGING:
+Position TickFan not just as a ticketing site, but as a smarter sports ticketing platform that:
+- protects fans
+- prevents fraud
+- controls resale abuse
+- helps clubs manage fair access
+- improves discovery and attendance experience
+
+ALSO:
+- Add any needed mock logic or realistic demo data for these features
+- Make the interactions believable even if they are demo-only
+- Keep navigation and layout clean
+- Make these features visible enough that a reviewer immediately notices them
+
+FINAL RESULT:
+After this update, TickFan should feel like a premium sports ticketing startup with:
+- anti-scalping protection
+- QR ticket verification
+- intelligent match discovery
+
+At the end, summarize exactly where each of the three features was added in the UI.
